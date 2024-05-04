@@ -69,7 +69,8 @@
           >
             <input
               class="w-full px-3 xl:px-[31px] py-3 sm:py-[17px] bg-transparent text-lightBlack placeholder:text-lightDray focus:outline-none placeholder:font-semibold"
-              type="text"
+              type="email"
+              required
               placeholder="Your Email"
             />
             <button
