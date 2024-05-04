@@ -1,9 +1,9 @@
 <template>
   <section class="relative min-h-screen overflow-hidden z-[1]">
-    <span class="absolute top-0 left-0 z-[-1]">
+    <span class="absolute top-0 left-0 z-[-1] shadow-animation">
       <HeroLeftTopShadow />
     </span>
-    <span class="absolute top-0 left-0 z-[-1]">
+    <span class="absolute top-0 left-0 z-[-1] shadow-animation">
       <HeroMidShadow />
     </span>
     <NavBar />
