@@ -2,9 +2,11 @@
   <div class="bg-lightBlack">
     <div class="xl:max-w-[1344px] px-3 container mx-auto">
       <div
-        class="flex justify-between py-20 md:pt-[104px] md:pb-[84px] flex-wrap"
+        class="flex justify-between py-10 sm:py-14 md:py-20 md:pt-[104px] md:pb-[84px] flex-wrap"
       >
-        <div class="w-full sm:w-1/2 lg:w-[22%] xl:w-1/4">
+        <div
+          class="w-full sm:w-1/2 lg:w-[22%] xl:w-1/4 text-center sm:text-start"
+        >
           <a
             href="/"
             class="max-w-[129px] inline-block mb-5 sm:mb-10 lg:mb-[50px]"
@@ -20,7 +22,9 @@
           >
             {{ footerData.followTitle }}
           </p>
-          <div class="flex items-center text-red-50 gap-[13px]">
+          <div
+            class="flex items-center text-red-50 gap-[13px] justify-center sm:justify-start"
+          >
             <a
               class="size-[35px] sm:size-[44px] bg-green hover:bg-yellow rounded-full flex items-center justify-center duration-300 social_icons"
               v-for="(obj, index) in footerData.socialLinks"
@@ -32,7 +36,7 @@
           </div>
         </div>
         <div class="w-full sm:w-1/2 lg:w-[35%] xl:w-1/3 mt-10 sm:mt-0">
-          <div class="flex justify-between">
+          <div class="flex justify-between text-center sm:text-start">
             <div v-for="(group, index) in footerData.links" :key="index">
               <p
                 class="font-bold text-lg sm:text-xl xl:text-2xl text-white lg:pb-3"
@@ -41,7 +45,7 @@
               </p>
               <div class="flex flex-col">
                 <a
-                  class="inline-block text-white text-sm sm:text-base md:text-lg mt-3 sm:mt-[17px]"
+                  class="inline-block text-white text-sm sm:text-base md:text-lg mt-3 sm:mt-[17px] hover:opacity-70 duration-300"
                   v-for="(link, linkIndex) in group.links"
                   :key="linkIndex"
                   :href="link.url"
@@ -52,14 +56,17 @@
             </div>
           </div>
         </div>
-        <div class="w-full lg:w-1/3 mt-10 lg:mt-0">
+        <div class="w-full lg:w-1/3 mt-10 lg:mt-0 text-center sm:text-start">
           <p class="font-bold text-white text-xl sm:text-2xl mb-[10px]">
             {{ footerData.form.title }}
           </p>
           <p class="font-normal text-white text-lg mb-5 sm:mb-8 lg:mb-9">
             {{ footerData.form.title }}
           </p>
-          <div class="bg-white flex items-center p-[5px] max-w-[430px]">
+          <form
+            class="bg-white flex items-center p-[5px] max-w-[430px]"
+            @submit.prevent
+          >
             <input
               class="w-full px-3 xl:px-[31px] py-3 sm:py-[17px] bg-transparent text-lightBlack placeholder:text-lightDray focus:outline-none placeholder:font-semibold"
               type="text"
@@ -70,7 +77,7 @@
             >
               Subscribe
             </button>
-          </div>
+          </form>
         </div>
       </div>
     </div>
