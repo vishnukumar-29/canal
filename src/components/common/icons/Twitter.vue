@@ -1,5 +1,6 @@
 <template>
   <svg
+    class="w-full max-w-[16px] sm:max-w-[19px] max-h-[16px] sm:max-h-[19px]"
     xmlns="http://www.w3.org/2000/svg"
     width="19"
     height="19"

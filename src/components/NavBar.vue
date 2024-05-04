@@ -39,12 +39,14 @@
         </button>
       </div>
       <div class="flex items-center gap-4 sm:gap-8">
-        <WorldNet />
+        <span class="cursor-pointer duration-300 hover:translate-y-[-5px]">
+          <WorldNet />
+        </span>
         <span class="cursor-pointer sm:hidden" @click="toggleClicked">
           <Toggle />
         </span>
         <button
-          class="text-green border-green border-[1.5px] hidden sm:flex gap-1 items-center font-semibold text-sm sm:text-base md:text-lg px-5 py-[13px]"
+          class="text-green border-green border-[1.5px] hidden sm:flex gap-1 items-center font-semibold text-sm sm:text-base md:text-lg px-5 py-[13px] duration-300 hover:bg-green hover:text-white group"
         >
           <BtnIcon />
           Join
