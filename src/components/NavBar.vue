@@ -1,6 +1,6 @@
 <template>
   <div
-    class="xl:max-w-[1344px] px-3 container mx-auto py-6 xl:py-[30px] flex items-center justify-between"
+    class="xl:max-w-[1344px] px-3 container mx-auto py-3 sm:py-6 xl:py-[30px] flex items-center justify-between"
   >
     <div
       @click="toggleClicked"
@@ -14,7 +14,7 @@
     </a>
     <div class="flex items-center gap-10 lg:gap-[100px]">
       <div
-        class="flex flex-col sm:flex-row gap-4 sm:gap-[30px] items-start sm:items-center bg-white z-10 absolute top-3 sm:top-0 right-3 sm:right-0 sm:relative w-[180px] sm:w-fit rounded-md shadow-lg sm:shadow-none p-6 sm:p-0 duration-300"
+        class="flex flex-col sm:flex-row gap-4 sm:gap-[30px] items-start sm:items-center bg-white z-10 absolute top-6 sm:top-0 right-3 sm:right-0 sm:relative w-[180px] sm:w-fit rounded-md shadow-lg sm:shadow-none p-6 sm:p-0 duration-300"
         :class="{ 'right-[-100%]': !isClicked }"
       >
         <span
@@ -32,7 +32,7 @@
           {{ obj.link }}
         </a>
         <button
-          class="text-green border-green border-[1.5px] flex sm:hidden gap-1 items-center font-semibold text-sm sm:text-base md:text-lg px-5 py-[13px]"
+          class="text-green border-green border-[1.5px] flex sm:hidden gap-1 items-center font-semibold text-sm sm:text-base md:text-lg sm:px-5 sm:py-[13px] ps-2 pe-3 py-2"
         >
           <BtnIcon />
           Join
@@ -71,11 +71,19 @@ const navLinks = [
     linkUrl: "#mission",
   },
 ];
-import { ref } from "vue";
+import { ref, watch } from "vue";
 
 const isClicked = ref(false);
 
 const toggleClicked = () => {
   isClicked.value = !isClicked.value;
 };
+watch(isClicked, (newValue) => {
+  const body = document.body;
+  if (newValue) {
+    body.classList.add("overflow-hidden");
+  } else {
+    body.classList.remove("overflow-hidden");
+  }
+});
 </script>
