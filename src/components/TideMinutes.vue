@@ -1,3 +1,36 @@
 <template>
-  <div class="xl:max-w-[1344px] px-3 container mx-auto">TideMinutes</div>
+  <div class="xl:max-w-[1344px] px-3 container mx-auto">
+    <div class="py-10 sm:py-14 md:py-24 lg:py-32 xl:py-[150px]">
+      <h2
+        class="font-bold text-2xl md:text-3xl lg:text-4xl xl:text-[50px] text-lightBlack text-center mb-[50px]"
+      >
+        {{ tideMinutesData.title }}
+      </h2>
+      <div
+        class="flex items-center justify-center gap-5 sm:gap-10 md:gap-14 lg:gap-20 xl:gap-24 2xl:gap-[106px]"
+      >
+        <img
+          class="w-full max-w-[80px] xs:max-w-[100px] sm:max-w-[150px] md:max-w-[200px] lg:max-w-[250px] xl:max-w-[300px] 2xl:max-w-[388px]"
+          src="/assets/images/tideMinutes/right-elements.webp"
+          alt="logo"
+        />
+        <img
+          class="w-full max-w-[80px] xs:max-w-[100px] sm:max-w-[150px] md:max-w-[200px] lg:max-w-[250px] xl:max-w-[300px] 2xl:max-w-[370px]"
+          src="/assets/images/tideMinutes/tide-phone.webp"
+          alt="logo"
+        />
+        <img
+          class="w-full max-w-[80px] xs:max-w-[100px] sm:max-w-[150px] md:max-w-[200px] lg:max-w-[250px] xl:max-w-[300px] 2xl:max-w-[388px]"
+          src="/assets/images/tideMinutes/left-elements.webp"
+          alt="logo"
+        />
+      </div>
+    </div>
+  </div>
 </template>
+
+<script setup>
+const tideMinutesData = {
+  title: "Turn The Tide In Minutes",
+};
+</script>

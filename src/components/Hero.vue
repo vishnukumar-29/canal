@@ -28,17 +28,17 @@
           Join the Waitlist
         </p>
         <form
-          class="flex justify-center lg:justify-start items-center gap-5"
+          class="flex justify-center lg:justify-start items-center gap-2 xs:gap-3 sm:gap-5"
           @submit.prevent
         >
           <div
-            class="relative w-[60%] sm:w-full max-w-[300px] xl:max-w-[391px]"
+            class="relative w-[65%] sm:w-full max-w-[300px] xl:max-w-[391px]"
           >
-            <span class="absolute top-1/2 translate-y-[-50%] left-3 sm:left-5">
+            <span class="absolute top-1/2 translate-y-[-50%] left-3 sm:left-5 hidden xs:block">
               <Mail class="max-w-[20px] h-auto sm:max-w-none" />
             </span>
             <input
-              class="py-3 sm:py-4 ps-9 sm:ps-[54px] border border-[#E0E0E0] bg-[#EEEEEE] w-full placeholder:text-darkDray text-lightBlack text-sm sm:text-base md:text-lg font-normal focus:outline-none focus:border-lightBlack"
+              class="py-3 sm:py-4 px-3 xs:ps-9 sm:ps-[54px] border border-[#E0E0E0] bg-[#EEEEEE] w-full placeholder:text-darkDray text-lightBlack text-sm sm:text-base md:text-lg font-normal focus:outline-none focus:border-lightBlack"
               type="email"
               name="email"
               placeholder="Enter Your Email Address"
