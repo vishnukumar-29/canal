@@ -8,7 +8,6 @@ import NavBar from "./components/NavBar.vue";
 </script>
 
 <template>
-  <NavBar />
   <Hero />
   <SwimmingUpstream />
   <Fighting />
