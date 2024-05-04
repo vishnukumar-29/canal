@@ -86,7 +86,7 @@
       <p
         class="text-white text-center text-base sm:text-lg font-normal leading-[140%]"
       >
-        {{ footerData.copyRight }}
+        Copyright {{currentYear}}  {{ footerData.copyRight }}
       </p>
     </div>
   </div>
@@ -135,8 +135,9 @@ const footerData = {
     title: "Subscribe to Our Newsletter",
     subTitle: "Stay up to date",
   },
-  copyRight: "Copyright 2022 uifry.com all rights reserved",
+  copyRight: " uifry.com all rights reserved",
 };
+const currentYear = new Date().getFullYear();
 </script>
 
 <style></style>

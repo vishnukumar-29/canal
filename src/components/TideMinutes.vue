@@ -21,8 +21,13 @@
           class="flex items-center justify-center gap-5 sm:gap-10 md:gap-14 lg:gap-20 xl:gap-24 2xl:gap-[106px] relative flex-col xs:flex-row"
         >
           <img
-            class="w-full max-w-[80px] xs:max-w-[260px] sm:max-w-[400px] md:max-w-[540px] lg:max-w-[700px] xl:max-w-[850px] 2xl:max-w-[1040px] absolute z-[-1] top-[38%] left-[48%] -translate-x-1/2"
+            class="w-full max-w-[80px] xs:max-w-[260px] sm:max-w-[400px] md:max-w-[540px] hidden xs:block lg:max-w-[700px] xl:max-w-[850px] 2xl:max-w-[1040px] absolute z-[-1] top-[38%] left-[48%] -translate-x-1/2"
             src="/assets/images/tideMinutes/arrow.webp"
+            alt="logo"
+          />
+          <img
+            class="w-full top-[6.7%] max-w-[235px] xs:max-w-[260px] sm:max-w-[400px] md:max-w-[540px] xs:hidden lg:max-w-[700px] xl:max-w-[850px] 2xl:max-w-[1040px] absolute z-[-1] left-[48%] -translate-x-1/2"
+            src="/assets/images/tideMinutes/mobile-arrow.webp"
             alt="logo"
           />
           <img
