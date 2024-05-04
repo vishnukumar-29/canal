@@ -8,6 +8,7 @@ module.exports = {
         green: "#127780",
         lightBlack: "#161616",
         darkDray: "#424242",
+        yellow: "#FFD300",
       },
     },
   },
