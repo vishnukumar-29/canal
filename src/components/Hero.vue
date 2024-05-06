@@ -34,7 +34,9 @@
           <div
             class="relative w-[65%] sm:w-full max-w-[300px] xl:max-w-[391px]"
           >
-            <span class="absolute top-1/2 translate-y-[-50%] left-3 sm:left-5 hidden xs:block">
+            <span
+              class="absolute top-1/2 translate-y-[-50%] left-3 sm:left-5 hidden xs:block"
+            >
               <Mail class="max-w-[20px] h-auto sm:max-w-none" />
             </span>
             <input
@@ -65,7 +67,7 @@
 </template>
 <script setup>
 import NavBar from "./NavBar.vue";
-import HeroLeftTopShadow from "./common/icons/HeroLeftTopShadow.vue";
-import HeroMidShadow from "./common/icons/HeroMidShadow.vue";
-import Mail from "./common/icons/Mail.vue";
+import HeroLeftTopShadow from "./icons/HeroLeftTopShadow.vue";
+import HeroMidShadow from "./icons/HeroMidShadow.vue";
+import Mail from "./icons/Mail.vue";
 </script>

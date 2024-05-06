@@ -7,8 +7,7 @@ module.exports = {
       colors: {
         green: "#127780",
         lightBlack: "#161616",
-        darkDray: "#424242",
-        greyscale: "#81848A",
+        greyscale: "#424242",
         yellow: "#FFD300",
         lightBlue: "#F6FAFD",
         darkPink: "#F75555",

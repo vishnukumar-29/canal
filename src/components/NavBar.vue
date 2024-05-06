@@ -56,11 +56,11 @@
   </div>
 </template>
 <script setup>
-import BtnIcon from "./common/icons/BtnIcon.vue";
-import Cross from "./common/icons/Cross.vue";
-import NavLogo from "./common/icons/NavLogo.vue";
-import Toggle from "./common/icons/Toggle.vue";
-import WorldNet from "./common/icons/WorldNet.vue";
+import BtnIcon from "./icons/BtnIcon.vue";
+import Cross from "./icons/Cross.vue";
+import NavLogo from "./icons/NavLogo.vue";
+import Toggle from "./icons/Toggle.vue";
+import WorldNet from "./icons/WorldNet.vue";
 const navLinks = [
   {
     link: "Product",

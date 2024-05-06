@@ -1,5 +1,8 @@
 <template>
-  <div class="bg-lightBlue py-10 sm:py-14 md:py-20 lg:py-32 xl:py-[164px]" id="mission">
+  <div
+    class="bg-lightBlue py-10 sm:py-14 md:py-20 lg:py-32 xl:py-[164px]"
+    id="mission"
+  >
     <div class="xl:max-w-[1344px] px-3 container mx-auto">
       <div
         class="flex items-center justify-between gap-5 sm:gap-10 flex-col-reverse lg:flex-row"
@@ -50,9 +53,9 @@
 </template>
 
 <script setup>
-import Cash from "./common/icons/Cash.vue";
-import Dollar from "./common/icons/Dollar.vue";
-import Card from "./common/icons/Card.vue";
+import Cash from "./icons/Cash.vue";
+import Dollar from "./icons/Dollar.vue";
+import Card from "./icons/Card.vue";
 const fightingData = {
   title: "Fighting the Current with your Finances?",
   description:

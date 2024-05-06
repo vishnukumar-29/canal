@@ -5,7 +5,7 @@
         class="flex justify-between py-10 sm:py-14 md:py-20 md:pt-[104px] md:pb-[84px] flex-wrap"
       >
         <div
-          class="w-full sm:w-1/2 lg:w-[22%] xl:w-1/4 text-center sm:text-start"
+          class="w-full sm:w-1/2 lg:w-[22%] xl:w-[17%] text-center sm:text-start"
         >
           <a
             href="/"
@@ -86,16 +86,16 @@
       <p
         class="text-white text-center text-base sm:text-lg font-normal leading-[140%]"
       >
-        Copyright {{currentYear}}  {{ footerData.copyRight }}
+        Copyright {{ currentYear }} {{ footerData.copyRight }}
       </p>
     </div>
   </div>
 </template>
 <script setup>
-import Facebook from "./common/icons/Facebook.vue";
-import Twitter from "./common/icons/Twitter.vue";
-import Instagram from "./common/icons/Instagram.vue";
-import LinkedIn from "./common/icons/LinkedIn.vue";
+import Facebook from "./icons/Facebook.vue";
+import Twitter from "./icons/Twitter.vue";
+import Instagram from "./icons/Instagram.vue";
+import LinkedIn from "./icons/LinkedIn.vue";
 const footerData = {
   followTitle: "Follow Us",
   socialLinks: [

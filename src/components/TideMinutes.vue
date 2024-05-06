@@ -1,5 +1,5 @@
 <template>
-  <div class="relative">
+  <div class="relative" id="product">
     <span
       class="absolute top-[35%] left-0 -translate-y-1/2 z-[-1] w-full max-w-[100px] sm:max-w-[200px] md:max-w-[300px] lg:max-w-[500px] left_yellow_shadow"
     >
@@ -53,8 +53,8 @@
 </template>
 
 <script setup>
-import PurpleShadowLeft from "./common/icons/PurpleShadowLeft.vue";
-import YellowShadowRight from "./common/icons/YellowShadowRight.vue";
+import PurpleShadowLeft from "./icons/PurpleShadowLeft.vue";
+import YellowShadowRight from "./icons/YellowShadowRight.vue";
 const tideMinutesData = {
   title: "Turn The Tide In Minutes",
 };

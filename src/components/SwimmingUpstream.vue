@@ -37,7 +37,7 @@
 </template>
 
 <script setup>
-import YellowShadowLeft from "./common/icons/YellowShadowLeft.vue";
+import YellowShadowLeft from "./icons/YellowShadowLeft.vue";
 const fightingData = {
   title: "Swimming Upstream with your Finances?",
   description: [
